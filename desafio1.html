@@ -5,17 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Desafio 1</title>
     <style>
+        /* O seletor 'body' afeta o corpo inteiro da página */
         body {
-            background-image: linear-gradient(to  bottom left, rgb(243, 179, 227), rgb(158, 234, 240));
-            min-height: 100vh;       
+            /* Cria o fundo em gradiente (degradê) */
+            background-image: linear-gradient(to bottom left, rgb(243, 179, 227), rgb(158, 234, 240));
+            /* Garante que o gradiente cubra no mínimo 100% da altura da tela (vh = viewport height) */
+            min-height: 100vh;
         }
+
+        /* Estilo para TODAS as tags <h1> */
         h1 {
             font-family: comic sans ms, sans-serif;
+            /* Fonte de 40 'pontos' */
             font-size: 40pt;
+            /* Cor branca */
             color: rgb(255, 255, 255);
+            /* Sombra no texto: 2px horizontal, 2px vertical, 5px de 'blur' (esfumaçado), cor cinza */
             text-shadow: 2px 2px 5px rgb(8, 8, 8);
+            /* Centraliza o texto */
             text-align: center;
         }
+
+        /* Estilo para TODAS as tags <h2> */
         h2 {
             font-family: comic sans ms, sans-serif;
             font-size: 25pt;
@@ -23,72 +34,135 @@
             text-shadow: 3px 3px 5px rgb(0, 0, 0);
             text-align: center;
         }
+
+        /* Estilo para a classe '.amandoces' (usada na sua imagem principal) */
+        /* O '.' indica que é uma CLASSE */
         .amandoces {
+            /* Transforma a imagem em um 'bloco'. Isso é necessário para centralizar com margem. */
             display: block;
+            /* Define a margem da esquerda como 'auto' */
             margin-left: auto;
+            /* Define a margem da direita como 'auto' */
             margin-right: auto;
+            /* O 'truque' (margin-left: auto + margin-right: auto) centraliza o bloco na página */
+            
+            /* Sombra na CAIXA da imagem */
             box-shadow: 5px 5px 15px rgb(0, 0, 0);
         }
+
+        /* Estilo para TODAS as listas <ul> */
         ul {
             font-family: Arial, sans-serif;
             font-size: 14pt;
             color: rgb(124, 69, 69);
+            /* Define uma largura fixa para o bloco da lista */
             width: 200px;
+            /* Centraliza o bloco da lista (margem de 20px em cima/baixo, auto dos lados) */
             margin: 20px auto;
-            padding: 10px;             
-    
+            /* 'padding' é o espaço interno, para o texto não colar na borda (invisível) */
+            padding: 10px;
         }
+
+        /* Estilo para a classe '.texto' (usada nos seus parágrafos principais) */
         .texto {
             font-family: Arial, sans-serif;
             font-size: 14pt;
             color: rgb(80, 42, 42);
+            /* O parágrafo vai ocupar 60% da largura da tela (fica mais fino) */
             width: 60%;
+            /* Centraliza o bloco do parágrafo na tela */
             margin: 20px auto;
+            /* Alinha o texto de forma 'justificada' (como em um jornal, reto dos dois lados) */
             text-align: justify;
         }
+
+        /* Estilo para a classe '.textoinstagram' (usada no parágrafo do link) */
         .textoinstagram {
             text-align: center;
+            /* FIX: Removi um 'margin-top: 20px;' que estava aqui, 
+               porque a linha 'margin: 10px auto;' abaixo já define a margem (10px em cima/baixo) */
             font-family: Arial, sans-serif;
             font-size: 14pt;
             color: rgb(80, 42, 42);
             width: 60%;
             margin: 10px auto;
-            
         }
+
+        /* Estilo para a classe '.logoinsta' (usada na imagem do Instagram) */
         .logoinsta {
-            display: block; 
-            margin-top: 15px;       
-             margin-left: auto;
-             margin-right: auto;
+            /* Transforma em bloco para poder centralizar */
+            display: block;
+            /* Espaço de 15px ACIMA da logo, para separar do texto */
+            margin-top: 15px;
+            /* Centraliza a imagem */
+            margin-left: auto;
+            margin-right: auto;
             box-shadow: 5px 5px 15px rgb(0, 0, 0);
+            /* O 'truque' para fazer a imagem quadrada ficar 100% redonda */
             border-radius: 50%;
         }
+
+        /* Estilo para a NOVA tag <footer> */
+        footer {
+            /* Cor de fundo sólida para o rodapé */
+            background-color: #4e54c8;
+            /* Cor do texto dentro do rodapé */
+            color: white;
+            text-align: center;
+            /* Espaçamento interno: 20px em cima/baixo, 0 nos lados */
+            padding: 20px 0;
+            /* Espaço acima do rodapé, para separar do resto do site */
+            margin-top: 40px;
+        }
+
+        /* Seletor específico: afeta SÓ as tags <p> que estão DENTRO de um <footer> */
+        footer p {
+            font-family: Arial, sans-serif;
+            font-size: 12pt;
+            color: white;
+            /* Faz o parágrafo ocupar 100% da largura do rodapé (ignora o width: 60% da classe .texto) */
+            width: 100%;
+            /* Espaçamento pequeno entre as linhas do rodapé */
+            margin: 5px 0;
+            /* Garante que o texto fique centralizado (ignora o text-align: justify da classe .texto) */
+            text-align: center;
+        }
     </style>
-    </head>
+</head>
+
 <body>
     <h1>Amandoces</h1>
     <h2>A felicidade tem sabor!</h2>
-    <img class= "amandoces" src="amandocescarton.jpg"
-    alt="amandoces"
-    width="300"
-    height="400">   
+
+    <img class="amandoces" src="amandocescarton.jpg" alt="amandoces" width="300" height="400">
+
     <p class="texto">
         Nossos doces são feitos com ingredientes selecionados e muito carinho para proporcionar momentos inesquecíveis.
     </p>
     <p class="texto">
         Experimente nossas delícias e descubra o verdadeiro sabor da felicidade!
     </p>
+
     <h2>Por que escolher Amandoces?</h2>
+
     <ul>
-        <li>Doces artesanais</li>
-        <li>Feitos com amor</li>
+        <li>Doces artesanais</li> <li>Feitos com amor</li>
         <li>Sabor incomparável</li>
     </ul>
 
     <p class="textoinstagram">
         Siga-nos nas redes sociais:
-        <a href="https://www.instagram.com/amandocesrj"><img class="logoinsta" src="instagram.jpg" alt="instagram" width="100" height="100"></a>
+        <a href="https://www.instagram.com/amandocesrj">
+            <img class="logoinsta" src="instagram.jpg" alt="instagram" width="100" height="100">
+        </a>
     </p>
-</body>
 
-</html>
+    <footer>
+        <p>© 2025 Amandoces - Todos os direitos reservados.</p>
+        <p>Desenvolvido por Diego Menezes</p>
+    </footer>
+
+</body> 
+
+</html> ```
+
